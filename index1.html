@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vertical Farming - Future of Agriculture</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI', sans-serif;}
+        body{background:#f7fdf7;color:#222;scroll-behavior:smooth;}
+        nav{position:fixed;top:0;width:100%;background:#fff;padding:15px 8%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 10px rgba(0,0,0,0.1);z-index:1000;}
+        nav h1{color:#2e7d32;font-size:24px;}
+        nav h1 span{color:#81c784;}
+        nav ul{list-style:none;display:flex;gap:25px;}
+        nav ul li a{text-decoration:none;color:#333;font-weight:600;transition:0.3s;}
+        nav ul li a:hover{color:#2e7d32;}
+        section{padding:100px 8% 60px;}
+        .hero{background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1464226184884-fa280b87c399');background-size:cover;background-position:center;height:100vh;display:flex;flex-direction:column;justify-content:center;color:#fff;text-align:center;}
+        .hero h2{font-size:50px;margin-bottom:15px;}
+        .hero p{font-size:18px;max-width:700px;margin:0 auto 25px;}
+        .btn{background:#2e7d32;color:#fff;padding:12px 25px;border-radius:25px;text-decoration:none;font-weight:bold;display:inline-block;}
+        .btn:hover{background:#1b5e20;}
+        .title{text-align:center;font-size:32px;color:#2e7d32;margin-bottom:40px;}
+        .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px;}
+        .card{background:#fff;padding:25px;border-radius:15px;box-shadow:0 5px 15px rgba(0,0,0,0.08);text-align:center;transition:0.3s;}
+        .card:hover{transform:translateY(-8px);}
+        .card h3{color:#2e7d32;margin:15px 0 10px;}
+        .about-box{display:flex;gap:40px;align-items:center;flex-wrap:wrap;}
+        .about-box img{width:100%;max-width:500px;border-radius:15px;}
+        .contact-form{max-width:600px;margin:auto;background:#fff;padding:30px;border-radius:15px;box-shadow:0 5px 15px rgba(0,0,0,0.08);}
+        .contact-form input, .contact-form textarea{width:100%;padding:12px;margin:10px 0;border:1px solid #ccc;border-radius:8px;}
+        footer{background:#1b5e20;color:#fff;text-align:center;padding:20px;margin-top:40px;}
+    </style>
+</head>
+<body>
+
+<nav>
+    <h1>Vertical<span>Farming</span></h1>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#types">Types</a></li>
+        <li><a href="#benefits">Benefits</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="home" class="hero">
+    <h2>Grow More With Less Land</h2>
+    <p>Vertical Farming is the future of agriculture where crops are grown in vertically stacked layers to save space and produce healthy food.</p>
+    <a href="#about" class="btn">Explore More</a>
+</section>
+
+<section id="about">
+    <h2 class="title">About Vertical Farming</h2>
+    <div class="about-box">
+        <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b" alt="Vertical Farm">
+        <div>
+            <p style="line-height:1.7;font-size:17px;">
+                Vertical farming is a modern method of growing crops in vertically stacked layers. It uses controlled environment agriculture (CEA) technology, where temperature, light, humidity and water are fully controlled.<br><br>
+                Our mission is to provide fresh, pesticide-free food in urban areas with 95% less water consumption. It is the perfect solution for food security for the growing population.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="types" style="background:#e8f5e9;">
+    <h2 class="title">Types of Vertical Farming</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>1. Hydroponics</h3>
+            <p>hydroponics is a Growing plants without soil, using mineral nutrient solutions in  the  water.</p>
+        </div>
+        <div class="card">
+            <h3>2. Aeroponics</h3>
+            <p>aeroponics is a Plants roots are in air and misted with nutrient solution. Uses 90% less of  water.</p>
+        </div>
+        <div class="card">
+            <h3>3. Aquaponics</h3>
+            <p>aquaponics is a Combination of fish farming and plant growing. Fish provide waste food for plants.</p>
+        </div>
+    </div>
+</section>
+
+<section id="benefits">
+    <h2 class="title">Benefits</h2>
+    <div class="grid">
+        <div class="card"><h3> Less Water</h3><p>Uses 95% less water than traditional farming.</p></div>
+        <div class="card"><h3> No Land Needed</h3><p>Can be done in cities, rooftops and small buildings.</p></div>
+        <div class="card"><h3> All Season</h3><p>Crops can be grown 365 days, no dependency on weather.</p></div>
+        <div class="card"><h3> Fresh & Healthy</h3><p>100% pesticide-free and fresh organic produce.</p></div>
+    </div>
+</section>
+
+<section id="contact" style="background:#e8f5e9;">
+    <h2 class="title">Contact Us</h2>
+    <div class="contact-form">
+        <input type="text" placeholder="Your Name - Bhumika">+
+        <textarea rows="4" placeholder="Your Message"></textarea>
+    </div>
+</section>
+</body>
+</html>
